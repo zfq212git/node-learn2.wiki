@@ -1,6 +1,9 @@
 怎样有效地学习 Node.js？
 https://www.zhihu.com/question/19793473
 
+How do I get started with Node.js
+https://stackoverflow.com/questions/2353818/how-do-i-get-started-with-node-js
+
 学习 Node.js 的 6 个步骤
 http://cnodejs.org/topic/535376501969a7b22aca6d24?_sm_au_=iVV00DPQ826Q7nD7
 
