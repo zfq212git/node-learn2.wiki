@@ -1,0 +1,13 @@
+怎样有效地学习 Node.js？
+https://www.zhihu.com/question/19793473
+
+学习 Node.js 的 6 个步骤
+http://cnodejs.org/topic/535376501969a7b22aca6d24?_sm_au_=iVV00DPQ826Q7nD7
+
+Understanding node.js
+http://debuggable.com/posts/understanding-node-js:4bd98440-45e4-4a9a-8ef7-0f7ecbdd56cb
+
+Understanding the node.js event loop
+http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/
+
+
